@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KTS - About</title>
+    <meta name="description"
+        content="SRPM Aspire Education and Welfare Society works for social development, education, health, women empowerment, and community welfare across India since 2012. Join us in making a difference." />
+    <link rel="canonical" href="/" />
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SRPM Aspire Education & Welfare Society | Empowering Communities" />
+    <meta property="og:description"
+        content="Working for social development, education, and empowerment across India since 2012. Join our mission to build a better future." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SRPM Aspire Education & Welfare Society" />
+    <meta name="twitter:description"
+        content="NGO dedicated to social development, education, and community empowerment in India" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        html {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            scroll-behavior: smooth;
+        }
+
+        .logo {
+            height: 130px;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+            border-radius: var(--radius);
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            border: none;
+            text-decoration: none;
+            font-size: 0.875rem;
+        }
+
+        .btn-sm {
+            height: 2.25rem;
+            padding: 0 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .btn-lg {
+            height: 2.75rem;
+            padding: 0 2rem;
+            font-size: 1rem;
+            border-radius: var(--radius);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            background-color: var(--card);
+            color: var(--foreground);
+        }
+
+        .btn-outline:hover {
+            background-color: #e5e7eb00;
+        }
+
+        .btn-gradient {
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            box-shadow: var(--shadow-primary);
+        }
+
+        .btn-gradient:hover {
+            box-shadow: var(--shadow-glow);
+            transform: translateY(-1px);
+        }
+
+        .gradient-text {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            background-color: hsla(220, 91%, 58%, 0.1);
+            color: var(--primary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+
+        h1,
+        .entry-content h1,
+        h2,
+        .entry-content h2,
+        h3,
+        .entry-content h3,
+        h4,
+        .entry-content h4,
+        h5,
+        .entry-content h5,
+        h6,
+        .entry-content h6 {
+            color: var(--ast-global-color-2);
+            font-size: 60px;
+        }
+
+        .about-hero {
+            padding: 40px 30px;
+
+            text-align: center;
+        }
+
+        .about-hero-content {
+            max-width: 64rem;
+            margin: 0 auto;
+        }
+
+        .about-hero-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .about-hero-title {
+                font-size: 3.75rem;
+            }
+
+
+        }
+
+        @media (max-width: 420px) {
+            .about-hero-title {
+                font-size: 30;
+            }
+
+            h1,
+            .entry-content h1,
+            h2,
+            .entry-content h2,
+            h3,
+            .entry-content h3,
+            h4,
+            .entry-content h4,
+            h5,
+            .entry-content h5,
+            h6,
+            .entry-content h6 {
+                color: var(--ast-global-color-2);
+                font-size: 35px;
+            }
+        }
+
+        .about-hero-description {
+            font-size: 1.25rem;
+            color: black;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "SRPM Aspire Education and Welfare Society",
+        "url": "/",
+        "description": "NGO focused on education, livelihood, healthcare, women empowerment, awareness, and environment programs in India."
+    }
+    </script>
+</head>
+
+<body>
+
+
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        <div class="container_banner emergency-banner-icon" style="max-width: 100%;">
+            <div class="emergency-banner-content">
+                <svg class="phone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                </svg>
+                <span>91-9424841126</span>
+
+
+            </div>
+
+            <div class="social-links">
+                <a href="" target="_blank"><i style="color: white;" class="fa-brands fa-instagram"></i></a>
+                <a href="" target="_blank"><i style="color: white;" class="fab fa-facebook-f"></i></a>
+
+
+                <a href="" target="_blank" style="color: white;" class="whatsapp_float">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.php" class="brand" aria-label="SRPM Society Home">
+                    <span class="brand-mark"><img class="logo" src="images/Financial Business Logo (1).png"
+                            alt=""></span>
+                    <span class="brand-name"></span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                     <li class="nav-item dropdown">
+  <a href="services.html" class="nav-link dropdown-toggle">
+    Services <i class="fa-solid fa-chevron-down"></i>
+  </a>
+
+  <ul class="dropdown-menu">
+  <li><a href="/services/it-hardware.html">IT Hardware & Support</a></li>
+  <li><a href="/services/software-development.html">Software & App Development</a></li>
+  <li><a href="/services/cloud-solutions.html">Cloud Solutions</a></li>
+  <li><a href="/services/cyber-security.html">Cyber Security</a></li>
+  <li><a href="/services/devops.html">DevOps Services</a></li>
+  <li><a href="/services/smart-city.html">Smart City Solutions</a></li>
+  <li><a href="/services/ai-technology.html">AI & Technology Development</a></li>
+  <li><a href="/services/digital-marketing.html">Digital Marketing & Analytics</a></li>
+  <li><a href="/services/software-testing.html">Software Testing</a></li>
+  <li><a href="/services/data-analytics.html">Data Analytics</a></li>
+  <li><a href="/services/web-development.html">Web Development</a></li>
+</ul>
+
+</li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="contact.html" class="button button-secondary">Get Started</a></li>
+                </ul>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+               <ul class="mobile-menu-list">
+                    <li><a href="index.html" class="mobile-menu-link ">Home</a></li>
+                    <li><a href="about.html" class="mobile-menu-link active">About</a></li>
+   <li class="mobile-dropdown">
+  <span class="mobile-menu-link mobile-dropdown-toggle">
+    Our Services <i class="fa-solid fa-chevron-down"></i>
+  </span>
+
+  <ul class="mobile-dropdown-menu">
+  <li><a href="/services/it-hardware.html">IT Hardware & Support</a></li>
+  <li><a href="/services/software-development.html">Software & App Development</a></li>
+  <li><a href="/services/cloud-solutions.html">Cloud Solutions</a></li>
+  <li><a href="/services/cyber-security.html">Cyber Security</a></li>
+  <li><a href="/services/devops.html">DevOps Services</a></li>
+  <li><a href="/services/smart-city.html">Smart City Solutions</a></li>
+  <li><a href="/services/ai-technology.html">AI & Technology Development</a></li>
+  <li><a href="/services/digital-marketing.html">Digital Marketing & Analytics</a></li>
+  <li><a href="/services/software-testing.html">Software Testing</a></li>
+  <li><a href="/services/data-analytics.html">Data Analytics</a></li>
+  <li><a href="/services/web-development.html">Web Development</a></li>
+</ul>
+
+</li>
+                    <li><a href="contact.html" class="mobile-menu-link">Contact</a></li>
+                     <li><a href="contact.html" class="button button-secondary">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-content">
+                <div class="section-badge">About KTS Digital Solution</div>
+                <h1 class="about-hero-title">
+                    Empowering Digital
+                    <span class="gradient-text">Transformation</span>
+                </h1>
+                <p class="about-hero-description">
+                    We are a forward-thinking technology company committed to advancing digital transformation in Nepal
+                    and beyond. Our focus lies in providing cutting-edge solutions and services in Artificial
+                    Intelligence (AI), Cybersecurity, Information Technology (IT) and digital innovation. Through
+                    strategic partnerships with national and international organizations, we offer specialized training,
+                    consultancy and technical services tailored to diverse sectors — including education, governance,
+                    security and private enterprise.
+                </p>
+               <a href="contact.html" style="text-decoration: none;">
+    <button class="btn btn-gradient btn-lg">
+        Get in Touch
+                    <i data-lucide="arrow-right"></i>
+                </button>
+               </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+
+                <h2 class="section-title"></h2>
+                <p class="section-description">
+                    From software and app development to digital marketing, system audits and cybersecurity solutions,
+                    we deliver impactful results driven by research, innovation and a deep understanding of local and
+                    global needs. Our team is also actively engaged in developing localized digital tools, conducting
+                    workshops and conferences and supporting technology integration in election campaigns, public
+                    institutions and national security. By continuously expanding our services and capabilities, we aim
+                    to empower individuals, institutions and governments to thrive in a rapidly evolving digital world.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+     <section class="mission-section enhanced-mission">
+  <div class="container">
+    <div class="mission-layout">
+
+      <!-- LEFT CONTENT -->
+      <div class="mission-text">
+        <span class="section-badge">Our Purpose</span>
+        <h2 class="section-title">Our Mission</h2>
+
+        <p class="mission-description">
+          At KTS Digital Solution Pvt. Ltd., our mission is to empower individuals, businesses, and governments with innovative, secure, and future-ready digital solutions. We are committed to.
+        </p>
+
+        <ul class="mission-list">
+          <li>Driving digital transformation through cutting-edge AI, Cybersecurity, and IT services</li>
+          <li>Building capacity and digital literacy by providing specialized training, consultancy, and knowledge-sharing initiatives</li>
+          <li>Fostering global collaborations with national and international partners to exchange expertise and develop impactful solutions.</li>
+          <li>Delivering sustainable and localized technologies that address both local challenges and global standards.</li>
+        </ul>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="mission-visual">
+        <img src="images/mission.png" alt="Digital mission illustration">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VISION & VALUES SECTION -->
+<section class="vision-values-section">
+  <div class="container">
+
+    <!-- SECTION HEADER -->
+    <div class="section-header">
+      <div class="purpose-pill">Our Principles</div>
+      <h2 class="section-title">Our Vision & Values</h2>
+    </div>
+
+    <!-- VISION CONTENT -->
+    <div class="vision-content">
+      <div class="vision-text">
+        <h3 class="gradient-text">Our Vision</h3>
+        <p>
+          Our vision is to create intelligent, scalable, and human-centric digital
+          solutions that empower businesses to thrive in a technology-driven future.
+          We strive to bridge innovation and impact through ethical, reliable,
+          and forward-thinking technology.
+        </p>
+      </div>
+      <div class="vision-image animate-right">
+        <img src="images/vision.png" alt="Our Vision Illustration">
+      </div>
+    </div>
+
+    <!-- VALUES GRID -->
+    <div class="val-grid">
+
+      <div class="val-card animate-card from-left">
+        <img src="https://img.icons8.com/?size=100&id=91604&format=png&color=1A1A1A" class="val-icon-img" alt="innovation">
+        <h4>Innovation First</h4>
+        <p>We continuously explore emerging technologies to deliver smarter solutions.</p>
+      </div>
+
+      <div class="val-card animate-card from-left">
+        <img src="https://img.icons8.com/?size=100&id=77164&format=png&color=1A1A1A" class="val-icon-img" alt="quality">
+        <h4>Quality & Reliability</h4>
+        <p>We build robust, scalable, and dependable digital products.</p>
+      </div>
+
+      <div class="val-card animate-card from-left">
+        <img src="https://img.icons8.com/?size=100&id=IhLxY8Rzzy8n&format=png&color=1A1A1A" class="val-icon-img" alt="trust">
+        <h4>Transparency & Trust</h4>
+        <p>Honest communication and ethical practices guide our work.</p>
+      </div>
+
+      <div class="val-card animate-card from-right">
+        <img src="https://img.icons8.com/?size=100&id=Wp1SRTxONbmx&format=png&color=1A1A1A" class="val-icon-img" alt="User-Centric">
+        <h4>User-Centric Approach</h4>
+        <p>We design solutions with real users at the center.</p>
+      </div>
+
+      <div class="val-card animate-card from-right">
+        <img src="https://img.icons8.com/?size=100&id=tT27ZrJY8Czy&format=png&color=1A1A1A" class="val-icon-img" alt="growth">
+        <h4>Continuous Growth</h4>
+        <p>We believe in learning, adapting, and evolving constantly.</p>
+      </div>
+
+      <div class="val-card animate-card from-right">
+        <img src="https://img.icons8.com/?size=100&id=59800&format=png&color=1A1A1A" class="val-icon-img" alt="collaboration">
+        <h4>Collaboration & Partnership</h4>
+        <p>We work closely with our clients as trusted partners to achieve meaningfuland long-lasting results.</p>
+     </div>
+
+
+    </div>
+  </div>
+</section>
+
+<section class="difference-choose-section">
+  <div class="container two-column-layout">
+
+    <div class="difference-left">
+      <span class="section-pill">What Makes Us Different</span>
+      <h2 class="section-heading">
+        We Don’t Just Build Solutions,<br>
+        We Build <span class="gradient-text">Impact</span>
+      </h2>
+
+      <p class="section-desc">
+        Our approach combines strategy, creativity, and technology to deliver
+        digital solutions that are scalable, reliable, and human-centric.
+      </p>
+
+      <ul class="difference-list">
+        <li>⦿ Problem-first approach, not tool-first</li>
+        <li>⦿ Strong focus on UI/UX & performance</li>
+        <li>⦿ Ethical and transparent processes</li>
+        <li>⦿ Long-term partnership mindset</li>
+      </ul>
+    </div> <aside class="why-choose-sidebar">
+      <div class="why-choose-card">
+        <div class="card-icon">
+          <img src="images/chooseicon.png" alt="Why Choose Us Icon" />
+        </div>
+        <h1 style="font-size: 45px; margin-bottom: 20px;">Why Choose Us?</h1>
+        <ul class="why-list">
+          <li>
+            <span class="dot"></span>
+            <div>
+              <strong>Expert Team</strong>
+              <p>Experienced professionals with proven track records</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <strong>Latest Technology</strong>
+              <p>Cutting-edge tools and modern solutions</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <strong>24/7 Support</strong>
+              <p>Round-the-clock assistance and maintenance</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <strong>Transparent Process</strong>
+              <p>Clear communication and full visibility at every step</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <strong>Cost-Effective Solutions</strong>
+              <p>High-quality delivery optimized for your budget</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+  </div> </section>
+
+
+  <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Left Section -->
+            <div class="footer-left">
+                <div class="footer-logo"><img class="logo" src="images/Financial Business Logo (1).png" alt=""></div>
+
+                <p class="footer-desc">
+                    KTS Digital Solution Pvt. Ltd., our mission is to empower individuals, businesses, and governments with innovative, secure, and future-ready digital solutions. We are committed to.
+                </p>
+
+                <!-- <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div> -->
+            </div>
+
+            <!-- Right Section -->
+            <div class="footer-right">
+
+                <div class="footer-col">
+                    <h4>About SRPM</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Head Office:
+                            Chabahil-6, Kathmandu
+                            <br> Bagmati Province, Nepal
+                        </li>
+                        <li>Email: Kts@gmail.com</li>
+                        <li>Phone: +977 984-3564518</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Branch Office</h4>
+                    <ul>
+
+                        <ul>
+                           
+                            <li>Lalitpur Branch Ward No. <br>
+                                 15, Khumaltar, Fulbari Marga 
+                                 <br>Lalitpur Metropolitan City,
+                                 <br> Bagmati Province, Nepal</li>
+                                  <li>Madhesh Province Branch Ward. <br>
+                                 No. 6, Rajbiraj Saptari District,
+                                 <br>Madhesh Province, Nepal
+                            
+                        </ul>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p style="color:black;">© 2025  KTS Digital Solution. Developed By ITE Infotech Pvt Ltd</p>
+
+            <div class="footer-links">
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+        const mobileToggle = document.getElementById('mobileToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+
+        // Open/close mobile menu
+        mobileToggle.addEventListener('click', () => {
+            mobileToggle.classList.toggle('open');
+            mobileMenu.classList.toggle('open');
+            mobileOverlay.classList.toggle('open');
+        });
+
+        // Close menu when clicking link
+        const mobileLinks = document.querySelectorAll('.mobile-menu-link, .mobile-menu .button');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileToggle.classList.remove('open');
+                mobileMenu.classList.remove('open');
+                mobileOverlay.classList.remove('open');
+            });
+        });
+
+        // Close menu when clicking outside
+        mobileOverlay.addEventListener('click', () => {
+            mobileToggle.classList.remove('open');
+            mobileMenu.classList.remove('open');
+            mobileOverlay.classList.remove('open');
+        });
+    </script>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            let slides = document.querySelectorAll(".hero-slide");
+            let index = 0;
+
+            function nextSlide() {
+                slides.forEach(s => s.classList.remove("active"));
+                slides[index].classList.add("active");
+                index = (index + 1) % slides.length;
+            }
+
+            setInterval(nextSlide, 3500);
+        });
+    </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // ────────────────────────────────────────────────
+  // TEMPORARY DEBUG: remove this line after testing
+  console.log("Animation script is running");
+  // ────────────────────────────────────────────────
+
+  if (window.innerWidth <= 480) {
+    // On mobile: force show everything (no animation)
+    document.querySelectorAll('.animate-right, .animate-left, .animate-card, .vision-image').forEach(el => {
+      el.classList.add('animate-active', 'in-view');
+    });
+    console.log("Mobile: forced animation classes");
+    return;
+  }
+
+  const elements = document.querySelectorAll(
+    '.mission-visual, .flow-image, .why-choose-card, ' +
+    '.vision-image, .animate-left, .animate-right, .animate-card'
+  );
+
+  if (elements.length === 0) {
+    console.warn("No animated elements found on page");
+    return;
+  }
+
+  console.log(`Found ${elements.length} elements to animate`);
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("animate-active", "in-view");
+          console.log("Animated:", entry.target.className); // debug which one triggered
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      rootMargin: "0px 0px -10% 0px",   // trigger earlier (when ~20% from top)
+      threshold: 0.01                    // very small visibility is enough
+    }
+  );
+
+  elements.forEach(el => {
+    observer.observe(el);
+  });
+});
+</script>
+
+</body>
+
+</html>
